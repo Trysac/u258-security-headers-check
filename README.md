@@ -28,11 +28,11 @@ const findings = checkHeaders(
 console.log(formatReport(findings, 'text'));
 ```
 
-CLI: the package's `bin` field runs `dist/bin.js`, which calls `run(process.argv.slice(2), ...)`:
+CLI: build the clone with `npm ci && npm run build`, then use `node dist/bin.js`. The package's `bin` field runs `dist/bin.js`, which calls `run(process.argv.slice(2), ...)`:
 
 ```bash
-security-headers-check https://example.com
-security-headers-check --format json https://example.com
+node dist/bin.js https://example.com
+node dist/bin.js --format json https://example.com
 ```
 
 To wire the same behaviour into your own script, call the exported `run()`:

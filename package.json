@@ -21,6 +21,9 @@
       "import": "./dist/index.js"
     }
   },
+  "bin": {
+    "security-headers-check": "dist/bin.js"
+  },
   "files": [
     "dist"
   ],
